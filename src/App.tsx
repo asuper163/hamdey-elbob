@@ -22,7 +22,7 @@ const socialLinks = [
 export default function App() {
   return (
     <main
-      className="h-dvh  w-full  flex flex-col relative bg-[url(/src/assets/Bg.png) bg-contain bg-center bg-no-repeat]"
+      className={`h-dvh  w-full  flex flex-col relative bg-contain bg-center bg-no-repeat]`}
       style={{
         backgroundImage: `url(${BgImg})`,
       }}
