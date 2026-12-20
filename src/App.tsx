@@ -107,7 +107,7 @@ export default function App() {
             text-center
           "
           >
-            © {new Date().getFullYear()} Created By TAPLY All
+            © {new Date().getFullYear()} Created By TAPLY
           </p>
         </div>
       </footer>
